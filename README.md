@@ -2,7 +2,7 @@
 
 This project is a front-end Art Gallery website created using HTML and CSS. The website is designed to showcase modern art exhibitions, famous artworks, and legendary artists through a clean and creative UI layout.
 
-
+Live demo:https://sanskruti-devkar.github.io/art-gallery/
 
 ##  Features
 
